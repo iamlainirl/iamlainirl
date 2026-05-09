@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Linux enthusiast building small systems that feel alive 🐧
+Linux enthusiast and beginner Go developer, in love with the terminal
 
 ## Current stack & tools
 
@@ -11,17 +11,18 @@ Linux enthusiast building small systems that feel alive 🐧
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
 ![systemd](https://img.shields.io/badge/systemd-222222?style=for-the-badge&logo=linux&logoColor=white)
 
+### 🦊 Code & automation
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![Makefile](https://img.shields.io/badge/Makefile-444444?style=for-the-badge&logo=gnu&logoColor=white)
+
 ### 🐳 Infrastructure
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
-### 🦊 Code & automation
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![Makefile](https://img.shields.io/badge/Makefile-444444?style=for-the-badge&logo=gnu&logoColor=white)
 
 ### 🔧 Git & CI
 
